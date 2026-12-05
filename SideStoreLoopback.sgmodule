@@ -1,5 +1,5 @@
-#!name=SideStore Loopback
-#!desc=用 Surge 替代 LocalDevVPN 做 10.7.0.1 回环（需 Surge iOS 5.23.0+，开增强模式）
+#!name=SideStore
+#!desc=Enables SideStore loopback via Surge.
 
 [General]
 ipv6-vif = disabled
